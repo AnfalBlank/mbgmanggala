@@ -1,4 +1,4 @@
-const BASE = '/api';
+const BASE = import.meta.env.VITE_API_BASE_URL || 'http://localhost:3005/api';
 
 export async function fetchApi(endpoint, options = {}) {
   const token = localStorage.getItem('token');
